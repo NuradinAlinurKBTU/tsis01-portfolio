@@ -1,0 +1,9 @@
+sequenceDiagram
+    actor Visitor
+    participant Browser
+    participant Host as InfinityFree
+    Visitor->>Browser: Choose a language
+    Browser->>Browser: Keep the fragment if it names a valid section
+    Browser->>Host: Request localized HTML over HTTPS
+    Host-->>Browser: Return the static page
+    Browser-->>Visitor: Open the corresponding section if present

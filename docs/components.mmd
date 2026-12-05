@@ -1,0 +1,10 @@
+flowchart LR
+    Content[Localized content] --> Generator[Node static generator]
+    Template[Shared HTML template] --> Generator
+    Generator --> Pages[Kazakh, Russian, English HTML]
+    CSS[Shared CSS] --> Release[Static release]
+    JS[Native link enhancement] --> Release
+    Pages --> Release
+    Release --> Host[InfinityFree HTTPS]
+    Host --> Browser[Visitor browser]
+    Browser -. User activates email link .-> Mail[University email]
