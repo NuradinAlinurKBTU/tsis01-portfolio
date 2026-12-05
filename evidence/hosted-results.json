@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "hosting": "InfinityFree File Manager, /htdocs",
+  "release": "32ff393cb0372a591a3cc1f515ce5ad78f035a0f",
+  "public_url": "https://alinur-nuradin.freedev.app/",
+  "browser": "Codex in-app browser",
+  "desktop_document_width_css_px": 1265,
+  "local_layout_test_widths_css_px": [320, 390, 768, 1440],
+  "routes": [
+    {
+      "language": "kk",
+      "url": "https://alinur-nuradin.freedev.app/",
+      "title": "Алинұр Нұрадин · Ақпараттық жүйелер · 3-курс",
+      "valid_section_targets": 6,
+      "overflow": false
+    },
+    {
+      "language": "ru",
+      "url": "https://alinur-nuradin.freedev.app/ru/index.html",
+      "title": "Алинур Нурадин · Информационные системы · 3-й курс",
+      "valid_section_targets": 6,
+      "overflow": false
+    },
+    {
+      "language": "en",
+      "url": "https://alinur-nuradin.freedev.app/en/index.html",
+      "title": "Alinur Nuradin · Information Systems · Third year",
+      "valid_section_targets": 6,
+      "overflow": false
+    }
+  ],
+  "stylesheet_loaded": "/assets/site.css?v=eb2ee70d53",
+  "visual_checks": "All three public locales rendered the dark cover, the three-column education timeline, and the semantic schedule without horizontal overflow at the measured desktop width.",
+  "language_switch": "English to Russian retained #work on the public site.",
+  "contact": "mailto:al_nuradin@kbtu.kz appeared in all three locales; no message was sent.",
+  "recovery": {
+    "requested_path": "/tsis-check/contrast-missing.html",
+    "observed": "Site-branded recovery view with three language links.",
+    "verified_exit_path": "/en/index.html",
+    "http_status": "Not captured in browser evidence."
+  },
+  "host_limitations": [
+    "Previously opened page URLs may display cached markup until refreshed."
+  ]
+}

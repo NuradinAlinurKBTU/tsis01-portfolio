@@ -1,0 +1,83 @@
+[
+  {
+    "browser": "Chrome",
+    "subject": "Metadata and section links (kk)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Responsive 320, 390, 768 and 1440 pixels (kk)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Contact (kk)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Metadata and section links (ru)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Responsive 320, 390, 768 and 1440 pixels (ru)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Contact (ru)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Metadata and section links (en)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Responsive 320, 390, 768 and 1440 pixels (en)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Contact (en)",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Switch language while preserving #work and #learning",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Recover from an unknown fragment on a language switch",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Preserve a valid encoded fragment and recover from malformed encoding",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Keyboard focus, skip link and navigation",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "Navigation works with JavaScript disabled",
+    "result": "PASS"
+  },
+  {
+    "browser": "Chrome",
+    "subject": "No JavaScript errors",
+    "result": "PASS"
+  },
+  {
+    "browser": "Edge",
+    "subject": "Start browser",
+    "result": "FAIL",
+    "message": "browserType.launch: Target page, context or browser has been closed"
+  }
+]
